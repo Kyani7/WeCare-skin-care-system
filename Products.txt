@@ -1,0 +1,12 @@
+Vitamin C Serum, Garnier, 151, 1500, France
+Skin Cleanser, Cetaphil, 67, 450, USA
+Sunscreen, Aqualogica, 300, 700, India
+Hyaluronic Serum, The Ordinary, 180, 1300, Canada
+Face Wash, Neutrogena, 237, 350, Japan
+Night Cream, Olay, 220, 850, UK
+Toner, Klairs, 20, 550, South Korea
+Face Mask, Ayurvedic, 190, 600, Nepal
+Moisturizer, Bioderma, 210, 750, China
+Acne Cream, Rosemerry, 240, 1000, France
+Baby oil, Jonson, 48, 250, India
+Eye Cream, Oreal, 100, 900, Australia

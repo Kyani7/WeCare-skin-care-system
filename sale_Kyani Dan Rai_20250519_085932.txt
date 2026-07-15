@@ -1,0 +1,9 @@
+WeCare - Customer Invoice
+Date: 2025-05-19 08:59:32.444205
+Customer: Kyani Dan Rai
+
+Items Purchased:
+- Vitamin C Serum: 10 (+3 free), Subtotal: Rs.30000.00, VAT (13%): Rs.3900.00, Total: Rs.33900.00
+- Skin Cleanser: 100 (+33 free), Subtotal: Rs.90000.00, VAT (13%): Rs.11700.00, Total: Rs.101700.00
+
+Grand Total (with VAT): Rs.135600.00

@@ -1,0 +1,8 @@
+WeCare - Customer Invoice
+Date: 2025-05-13 04:23:46.380173
+Customer: Tony Stark
+
+Items Purchased:
+- Vitamin C Serum: 2 (+0 free), Subtotal: Rs.6000.00, VAT (13%): Rs.780.00, Total: Rs.6780.00
+
+Grand Total (with VAT): Rs.6780.00

@@ -1,0 +1,8 @@
+WeCare - Customer Invoice
+Date: 2026-07-15 22:12:01.612871
+Customer: Kyani
+
+Items Purchased:
+- Toner: 3 (+1 free), Subtotal: Rs.3300.00, VAT (13%): Rs.429.00, Total: Rs.3729.00
+
+Grand Total (with VAT): Rs.3729.00

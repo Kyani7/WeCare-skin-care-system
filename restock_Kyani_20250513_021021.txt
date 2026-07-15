@@ -1,0 +1,8 @@
+WeCare - Restock Invoice
+Date: 2025-05-13 02:10:21.244185
+Supplier: Kyani
+
+Items Restocked:
+- Skin Cleanser: 50 @ Rs.450 = Rs.22500
+
+Total Cost: Rs.22500
